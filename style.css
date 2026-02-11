@@ -1,0 +1,145 @@
+            body {
+                background-color: rgb(9, 85, 125);
+                color: rgb(255, 255, 255);
+                font-family: 'Verdana';
+                font-size: 15px;
+            }
+            h1 {
+                font-size: 5em;
+                font-family: 'Snell Roundhand';
+                text-align: center;
+                margin-top: 25px;
+                color: rgb(211, 32, 32);
+                -webkit-text-stroke: 0.2px rgb(235, 211, 211); /* adds thin white border to heading */
+            }
+            h2 {
+                color: rgb(255, 255, 255);
+                font-size: 20px;
+                font-family: 'Courier New', Courier, monospace, sans-serif;
+                text-align: center;
+            }
+            img {
+                width: 357px;
+            }
+            .nav {
+                display: flex;
+                justify-content: space-between;
+                position: sticky; /* so that nav stays on top even if user scrolls down */
+                top: 0;
+                background-color: rgb(9, 85, 125);
+                z-index: 1000;
+            }
+            .nav-right a {
+                margin-left: 10px;
+            }
+            a { /* nav tabs */
+            display: inline-block;
+            color: rgb(231, 42, 42);   
+            background-color: rgb(255, 255, 255);   
+            text-decoration: none; 
+            border-radius: 8px; 
+            padding: 5px 20px;
+            margin: 4px;
+            }
+            a:hover { /* hover effect on nav */
+            background-color: rgb(7, 75, 112); /* when hovered, the nav buttons change to a darker color to show that it's working */
+            }
+            .logo {
+            height: 28px;   
+            width: auto;
+            display: block;
+            }
+            .logo-link {
+            padding: 2px 2px;  
+            }
+            
+            footer {
+                background-color: aliceblue; 
+                padding: 8px 60px;
+                color: black;
+                margin-top: 30px;
+            }
+
+            .footer-container {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .footer-left, .footer-right {
+                margin: 5px 0;
+            }
+            * {box-sizing:border-box}
+
+            .slideshow-container {
+            max-width: 1000px;
+            position: relative;
+            margin: auto;
+            }
+
+            .mySlides {
+            display: none;
+            position: relative;
+            }
+
+            .text {
+            position: absolute;
+            bottom: 550px;   
+            left: 51%;
+            transform: translateX(-50%);
+            color: white;
+            font-size: 25px;
+            font-family: 'Courier New', Courier, monospace;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-align: center;
+            }
+
+            .prev, .next {
+            cursor: pointer; /* so that user knows there is an interaction with the arrow buttons */
+            position: absolute;
+            top: 50%;
+            width: auto;
+            margin-top: -22px;
+            padding: 16px;
+            color: rgb(211, 38, 38);
+            font-weight: bold;
+            font-size: 18px;
+            transition: 0.7s ease;
+            border-radius: 0 3px 3px 0;
+            user-select: none;
+            }
+
+            .next {
+            right: 0;
+            border-radius: 3px 0 0 3px;
+            }
+
+            .prev:hover, .next:hover { /* hover effect on arrow buttons */
+            background-color: rgba(114, 81, 81, 0.8); /* when hovered, the arrow buttons change to a darker color to show that it's working */
+            }
+
+            .dot {
+            cursor: pointer; /* so that user knows there is an interaction with the circle buttons */
+            height: 15px;
+            width: 15px;
+            margin: 0 2px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            display: inline-block;
+            transition: background-color 0.6s ease; /* smooth fade in of circle buttons when hovered */
+            }
+
+            .active, .dot:hover {
+            background-color: rgb(150, 176, 198); /* when hovered, the circles change to a darker color to show that it's working */
+            }
+
+            .fade {
+            animation-name: fade;
+            animation-duration: 1.3s;
+            }
+
+            @keyframes fade {
+            from {opacity: .4}
+            to {opacity: 1}
+            }

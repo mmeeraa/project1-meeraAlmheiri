@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Drafts</title>
+        <style>
+            body {
+                background-color: rgb(255, 243, 197);
+                color: rgb(0, 0, 0);
+                font-family: 'Verdana';
+                font-size: 15px;
+            }
+            h1 {
+                font-size: 5em;
+                font-family: 'Snell Roundhand';
+                text-align: center;
+                margin-top: 25px;
+                color: rgb(9, 85, 125);
+            }
+            h2 {
+                color: rgb(45, 44, 44);
+                font-size: 20px;
+                font-family: 'Courier New', Courier, monospace, sans-serif;
+                text-align: center;
+            }
+            img {
+                width: 1100px;
+                height: 1400px
+            }
+            .img_center {
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .nav {
+                display: flex;
+                justify-content: space-between;
+                position: sticky; /* so that nav stays on top even if user scrolls down */
+                top: 0;
+                background-color: rgb(255, 243, 197);
+                z-index: 1000;
+            }
+            .nav-right a {
+                margin-left: 10px;
+            }
+            a { /* nav tabs */
+            display: inline-block;
+            color: rgb(9, 85, 125);   
+            background-color: rgb(255, 255, 255);   
+            text-decoration: none; 
+            border-radius: 8px; 
+            padding: 5px 20px;
+            margin: 4px;
+            }
+            a:hover { /* hover effect on nav */
+            background-color: rgb(241, 230, 182); /* when hovered, the nav buttons change to a darker color to show that it's working */
+            }
+            .logo {
+            height: 28px;   
+            width: auto;
+            display: block;
+            }
+            .logo-link {
+            padding: 2px 2px;  
+            }          
+            .container {
+            position: relative;
+            text-align: center;
+            color: rgb(0, 0, 0);
+            }
+            .top-left {
+            position: absolute;
+            top: 100px;
+            left: 363px;
+            text-align: left;
+            }
+
+            footer {
+                background-color: rgb(255, 255, 255); 
+                padding: 8px 60px;
+                color: black;
+                margin-top: 30px;
+            }
+
+            .footer-container {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .footer-left, .footer-right {
+                margin: 5px 0;
+            }
+        </style>
+    </head>
+
+    <!-- navigation -->
+    <div class="nav">
+        <a href="index.html" class="logo-link">
+            <img src="mailtalk.png" alt="MailTalk logo" class="logo">
+        </a>
+        <div class="nav-right">
+            <a href="inbox.html">Inbox</a>
+            <a href="drafts.html">Drafts</a>
+            <a href="replies.html">Replies</a>
+        </div>
+    </div>
+
+    <body>
+        <h1>Compose a Message</h1>
+        <h2>Practice what you could say with these easy examples and conversation starters</h2>
+        <div class="container">
+            <img src="typewriter.png">  <!-- places the text in list within the typewriter image -->
+            <div class="top-left" style="font-family: 'Courier New', Courier, monospace; font-size: 18px;">
+                <br><ul>Uni Related<br>
+                    <br><br><li>“What did you think of today’s class?”</li>
+                    <br><li>“Is there anything you’re looking forward to this semester?”</li>
+                    <br><li>“What made you choose your major/minor?”</li>
+                    <br><li>“Are there any courses you’ve taken that shouldn’t be missed?”</li>  
+                <br></ul>
+
+                <br><br><ul> Casual<br>
+                    <br><br><li>“How do you like to spend your free time?”</li>
+                    <br><li>“What would you do if you never had to work again?”</li>
+                    <br><li>“What kind of music do you listen to?”</li>
+                    <br><li>“This might be random, but what do you think of ___?”</li>  
+                <br></ul>
+
+                <br><br><ul> Situational<br>
+                   <br><br> <li>“This place is so crowded! What’s happening?”</li>
+                    <br><li>“I’ve never been here before, is it good?”</li>
+                    <br><li>“Look at the pretty sunset over there!”</li>
+                    <br><li>“I love your outfit! What are you favorite stores to shop at?</li>  
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-container">
+                <div class="footer-left">
+                    <p style="font-size: 14px;">📨 Contact us: contact@mailtalk.com | +971 50 123 4567</p>
+                </div>
+                <div class="footer-right">
+                    <p style="font-size: 14px;">MailTalk © 2026 | You’ve got mail 💌</p>
+                </div>
+            </div>
+        </footer>
+
+    </body>
+</html>

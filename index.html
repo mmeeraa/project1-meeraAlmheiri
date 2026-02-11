@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Home</title>
+        <style>
+            body { 
+                background-color: rgb(194, 231, 247);
+                color: rgb(0, 0, 0);
+                font-family: 'Verdana';
+                font-size: 15px;
+            }
+            h1 {
+                font-size: 6em;
+                margin-top: 25px;
+                margin-bottom: 35px;
+                font-family: 'Snell Roundhand';
+                text-align: center;
+                color: rgb(211, 38, 38);
+            }
+            h2 {
+                color: rgb(0, 0, 0);
+                font-size: 25px;
+                font-family: 'Courier New', Courier, monospace, sans-serif;
+                background-color: aliceblue;
+                text-align: center;
+            }
+            .mailbox {
+                width: 600px;
+                margin-left: 13px;
+
+            }
+            p {
+                color:black;
+                font-family: Verdana, Georgia, Tahoma, sans-serif;
+                font-size: 17px;
+                text-align: center;
+            }
+            video {
+                width: 780px;
+                margin-left: 35px;
+                margin-bottom: 20px;
+                /* border + shadow for the video */
+                border: 4px solid white;
+                border-radius: 20px;
+                box-shadow: 0 0 15px rgba(219, 29, 25, 0.4);
+            }
+            .nav {
+                display: flex;
+                justify-content: space-between;
+                position: sticky; /* so that nav stays on top even if user scrolls down */
+                top: 0;
+                background-color: rgb(194, 231, 247);
+                z-index: 1000;
+            }
+            .nav-right a {
+                margin-left: 10px;
+            }
+            a { /* nav tabs */
+                display: inline-block;
+                color: #e72a2a;   
+                background-color: rgb(255, 255, 255);   
+                text-decoration: none; 
+                border-radius: 8px; 
+                padding: 5px 20px;
+                margin: 4px;
+            }
+            a:hover { /* hover effect on nav */
+                background-color: rgb(218, 236, 251); /* when hovered, the nav buttons change to a darker color to show that it's working */
+            }
+            .logo {
+                height: 28px;   
+                width: auto;
+                display: block;
+            }
+
+            .logo-link {
+                padding: 2px 2px;  
+            }
+          
+            .image-link {
+                background: none;
+                padding: 0;
+                margin: 0;
+            }
+
+            footer {
+                background-color: aliceblue; 
+                padding: 8px 60px;
+                color: black;
+                margin-top: 30px;
+            }
+
+            .footer-container {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .footer-left, .footer-right {
+                margin: 5px 0;
+            }
+        </style>
+    </head>
+
+        <!-- navigation -->
+        <div class="nav">
+            <a href="index.html" class="logo-link">
+                <img src="mailtalk.png" alt="MailTalk logo" class="logo">
+            </a>
+            <div class="nav-right">
+                <a href="inbox.html">Inbox</a>
+                <a href="drafts.html">Drafts</a>
+                <a href="replies.html">Replies</a>
+            </div>
+        </div>
+
+    <body>
+        <h1>You've Got Mail!</h1>
+        <h2>Check your inbox, draft a letter, and reply back</h2>
+        <p>A space to help university students feel confident in social situations through simple, friendly communication tips.
+        </p>
+        <a href="inbox.html" class="image-link">
+            <img src="mailbox.png" class="mailbox"/>
+        </a> <video controls src="film.MOV"></video>
+        <footer>
+            <div class="footer-container">
+                <div class="footer-left">
+                    <p style="font-size: 14px;">📨 Contact us: contact@mailtalk.com | +971 50 123 4567</p>
+                </div>
+                <div class="footer-right">
+                    <p style="font-size: 14px;">MailTalk © 2026 | You’ve got mail 💌</p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

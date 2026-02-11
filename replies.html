@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Replies</title>
+        <style>
+            body {
+                background-color: rgb(120, 0, 0);
+                color: rgb(255, 255, 255);
+                font-family: 'verdana';
+                font-size: 15px;
+                text-align: center;
+                
+            }
+            h1 {
+                font-size: 5em;
+                font-family: 'Snell Roundhand';
+                text-align: center;
+                margin-top: 25px;
+                color: rgba(253, 236, 161);
+
+            }
+            h2 {
+                color: rgb(255, 255, 255);
+                font-size: 20px;
+                font-family: 'Courier New', Courier, monospace, sans-serif;
+                text-align: center;
+            }
+            img {
+                width: 950px;
+            }
+
+            .nav {
+                display: flex;
+                justify-content: space-between;
+                position: sticky; /* so that nav stays on top even if user scrolls down */
+                top: 0;
+                background-color: rgb(120, 0, 0);
+                z-index: 1000;
+            }
+            .nav-right a {
+                margin-left: 10px;
+            }
+            a { /* nav tabs */
+            display: inline-block;
+            color: rgb(120, 0, 0);   
+            background-color: rgb(255, 255, 255);   
+            text-decoration: none; 
+            border-radius: 8px; 
+            padding: 5px 20px;
+            margin: 4px;
+            }
+            a:hover { /* hover effect on nav */
+            background-color: rgb(253, 236, 161); /* when hovered, the nav buttons change to a darker color to show that it's working */
+            }
+            .logo {
+            height: 28px;   
+            width: auto;
+            display: block;
+            }
+            .logo-link {
+            padding: 2px 2px;  
+            }
+
+            .text {
+            position: absolute;
+            top: 305px;
+            left: 483px;
+            text-align: left;
+            }
+            .postcard-container {
+                position: relative; 
+                display: inline-block;
+                cursor: pointer;
+            }
+
+            .postcard-container img {
+                display: block;
+            }
+
+            .stamp {
+                position: absolute;
+                top: 65px;     
+                right: 33px; /* posiitions it exactly where the stamp needs to be on the postcard */
+                width: 50px;    
+                display: none;  
+                pointer-events: none;
+                transition: opacity 0.3s ease; /* smooth fade in */
+                opacity: 0;
+                display: block;
+            }
+            .postcard-container.clicked .stamp { /* when function detects click, the stamp appears (opaque) */
+            opacity: 1;
+            }
+
+            footer {
+                background-color: rgb(255, 255, 255); 
+                padding: 8px 60px;
+                color: black;
+                margin-top: 30px;
+            }
+
+            .footer-container {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .footer-left, .footer-right {
+                margin: 5px 0;
+            }
+        </style>
+    </head>
+
+    <!-- navigation -->
+    <div class="nav">
+        <a href="index.html" class="logo-link">
+            <img src="mailtalk.png" alt="MailTalk logo" class="logo">
+        </a>
+        <div class="nav-right">
+            <a href="inbox.html">Inbox</a>
+            <a href="drafts.html">Drafts</a>
+            <a href="replies.html">Replies</a>
+        </div>
+    </div>
+
+    <body>
+        <h1>Keep it Going</h1>
+        <h2>Learn how to respond, keep conversations going, and interact naturally with the people around you</h2>      
+
+        <!-- container that places the stamp within it and the text too -->
+        <div class="postcard-container"> 
+            <img id="postcard" src="postcard.jpg" alt="Postcard">
+            <img id="stamp" src="stamp.png" alt="Stamp" class="stamp" style="width: 160px;">
+            <div class="text" style="text-align: left; color:rgb(0, 0, 0); font-size: 12px; font-family: courier new;">
+                <ul>
+                    <li>Ask a follow-up question: Show interest instead of <br><br>  ending the conversation.</li><br>
+                    <li>React first, then reply: “That sounds ___. I think…”</li><br>
+                    <li>When you get nervous, it’s easy to start rambling:<br><br> Try saying one sentence and asking a question back.</li><br>
+                    <li>It’s okay to pause:  Take a second to compose your <br><br> thought before you answer, there’s no rush!</li> <br><br>
+                    <p style="color: rgb(118, 6, 6); font-family: verdana; font-size: 15px;">Click to stamp your postcard after reading! ♡ </p>  
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-container">
+                <div class="footer-left">
+                    <p style="font-size: 14px;">📨 Contact us: contact@mailtalk.com | +971 50 123 4567</p>
+                </div>
+                <div class="footer-right">
+                    <p style="font-size: 14px;">MailTalk © 2026 | You’ve got mail 💌</p>
+                </div>
+            </div>
+        </footer>
+        <script>
+            const postcard = document.getElementById('postcard'); // defining variables as constants 
+            const stamp = document.getElementById('stamp'); // to then let function listen for clicks 
+
+            postcard.addEventListener('click', () => {
+                postcard.parentElement.classList.add('clicked'); // which proceeds to line 91
+            });
+        </script>
+    </body>
+</html>
